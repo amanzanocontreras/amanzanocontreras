@@ -16,7 +16,7 @@ performance-oriented software engineering.
 [![Testing](https://skillicons.dev/icons?i=cypress,gherkin)](https://skillicons.dev)
 
 ### Frontend & UI
-[![Frontend](https://skillicons.dev/icons?i=react,angular,vue,less,figma)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=react,angular,vue,figma)](https://skillicons.dev)
 ## 🔗 Links
 [![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://amanzanocontreras.dev/)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://amanzanocontreras.dev/linkedin)
