@@ -7,7 +7,7 @@ performance-oriented software engineering.
 ## Tech Skills
 
 ### Backend & DevOps
-[![Backend](https://skillicons.dev/icons?i=go,ts,dotnet,bash,fastapi,nestjs,flask,express,nodejs,postgres,docker,ansible,nginx,gitlab,netlify,neovim,vim)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=go,ts,bash,fastapi,nestjs,express,nodejs,postgres,docker,nginx,gitlab,netlify,vim)](https://skillicons.dev)
 
 ### Data Science & ML
 [![Data Science](https://skillicons.dev/icons?i=py,sklearn,r,anaconda,matlab)](https://skillicons.dev)
