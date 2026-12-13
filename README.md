@@ -10,7 +10,7 @@ performance-oriented software engineering.
 [![Backend](https://skillicons.dev/icons?i=go,ts,bash,fastapi,ansible,postgres,docker,gitlab,vim)](https://skillicons.dev)
 
 ### Data Science & ML
-[![Data Science](https://skillicons.dev/icons?i=py,cpp,r,sklearn,tensorflow,anaconda,matlab)](https://skillicons.dev)
+[![Data Science](https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,anaconda,matlab)](https://skillicons.dev)
 
 ### Frontend & UI
 [![Frontend](https://skillicons.dev/icons?i=react,figma)](https://skillicons.dev)
